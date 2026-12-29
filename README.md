@@ -56,7 +56,7 @@ Zariadenie využíva RFID identifikáciu na kontrolu opakovaného hlasovania.
 
 Pri spracovaní výsledkov sa počíta s oddelením identifikácie čipu od samotného hodnotenia, aby vedúca jedálne pracovala s anonymnými výsledkami.
 
-## Informácie o projekte
+## Informácie o projekt
 
 **Názov:** Semafor chutí
 
