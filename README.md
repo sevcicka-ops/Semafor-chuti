@@ -2,7 +2,7 @@
 # Semafor chutí
 **IoT projekt – interaktívne zariadenie na hodnotenie školských obedov**
 
-## O projekte
+## O projekt
 
 **Semafor chutí** je inteligentné hlasovacie zariadenie určené do školskej jedálne. Umožňuje žiakom jednoducho, rýchlo a zábavne vyjadriť, ako im chutil obed.
 
